@@ -151,7 +151,7 @@ Transfer distances are simulated using a skewed distribution to reflect regional
 
 ## Sources and Assumptions
 
-All records are synthetic. Target outcome rates were chosen using published research where it was available.
+All records are synthetic. Rates and wait times were chosen using published research. Where no published figure was found, the value is marked as an assumption.
 
 | Outcome | Target share of visits | Basis |
 |---|---|---|
@@ -160,9 +160,9 @@ All records are synthetic. Target outcome rates were chosen using published rese
 | Left Without Being Seen | 2% | **Assumption** based on [all pediatric ED visits](https://research.childrenshospital.org/ftb/publications/left-without-being-seen-national-profile-children-who-leave-emergency-department); no rate specific to psychiatric visits was found |
 | Left Against Medical Advice | 2% | **Assumption**; no separate published rate was found. Equal to about 7% of patients who met criteria for admission |
 
-Within the visits that met criteria for admission, 17% are set to be sent home with a safety plan before a bed was available. This is an **assumption** based on the author's professional experience. The figure is borrowed from [a study of children who boarded more than 24 hours](https://clinician.nejm.org/nejm-jw.NA51062), in which 17% were discharged home.
+Within the visits that met criteria for admission, 17% are set to be sent home with a safety plan before a bed was available. No published rate was found for all admission-qualified patients, so this is an **assumption** that uses the figure from [a study of children who boarded more than 24 hours](https://clinician.nejm.org/nejm-jw.NA51062), in which 17% were discharged home.
 
-Bed waits are also an **assumption**, informed by the author's professional experience and research that varies widely. A [survey of US hospitals](https://pmc.ncbi.nlm.nih.gov/articles/PMC8603225) reported a median boarding time of 48 hours, while [national visit data](https://hsrc.himmelfarb.gwu.edu/gwhpubs/7860) found that about a third of admitted or transferred children stayed 12 hours or more. This dataset uses shorter waits for most patients and multi-day waits for about 1 in 4.
+Published bed wait times vary widely, so the distribution used here is also an **assumption**. A [survey of US hospitals](https://pmc.ncbi.nlm.nih.gov/articles/PMC8603225) reported a median boarding time of 48 hours, while [national visit data](https://hsrc.himmelfarb.gwu.edu/gwhpubs/7860) found that about a third of admitted or transferred children stayed 12 hours or more. This dataset uses shorter waits for most patients and multi-day waits for about 1 in 4.
 
 Because these rates are inputs, the dataset cannot be used to draw conclusions about real patients.
 
